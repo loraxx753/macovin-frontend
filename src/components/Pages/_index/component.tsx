@@ -22,7 +22,7 @@ const faqs = [
   {
     question: 'What’s Meanwhile?',
     answer:
-      'Meanwhile is the factory. Macovin is the company. Same bible habit: chats and notes become a profile so the next piece stays in your canon.',
+      'Meanwhile is the factory. Macovin is the company. Same voice-repo habit: chats and notes become a profile so the next piece stays in your canon.',
   },
   {
     question: 'How do we start?',
@@ -79,7 +79,7 @@ export const IndexPage: PageComponentType = () => {
           photo="aboutPath"
           reverse
           eyebrow="Meanwhile"
-          title="Macovin sells the voice. Meanwhile keeps the bible."
+          title="Macovin sells the voice. Meanwhile keeps the voice repo."
         >
           <p>
             Same tooling, same habits. Want the longer version? About page and

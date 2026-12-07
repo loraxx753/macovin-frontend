@@ -13,7 +13,7 @@ Pages:
 
 - **Home** (`/`) - voice content front door (not AI slop), Meanwhile as factory
 - **Work** (`/work`) - factory proof (Shimmering Stars) + later/secondary site ideas, from `src/lib/examples.ts`
-- **About** (`/about`) - chats → bible → piece; clock as proof
+- **About** (`/about`) - chats → voice repo → piece; clock as proof
 - **Contact** (`/contact`) - `POST /api/contact`, mailto fallback if API is down or unset
 - **404** (any other path) - plain "nothing here" page with links home and to Work
 
