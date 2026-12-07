@@ -1,6 +1,7 @@
 import { PageComponentType } from '@/lib/types';
 import { PageShell } from '@/components/Organisms/PageShell';
 import { ProblemSection } from '@/components/Organisms/ProblemSection';
+import { OfferLadder } from '@/components/Organisms/OfferLadder';
 import { Button } from '@/components/Atoms/Button';
 import { Photo, PhotoCredit } from '@/components/Atoms/Photo';
 import { SplitFeature } from '@/components/Organisms/SplitFeature';
@@ -71,43 +72,7 @@ export const IndexPage: PageComponentType = () => {
 
       <ProblemSection />
 
-      <section className="border-y-[3px] border-ink bg-band-dusk text-surface">
-        <PageSection>
-          <p className="eyebrow text-primary">How we work</p>
-          <h2 className="mt-3 max-w-3xl font-display text-3xl uppercase tracking-tight md:text-4xl text-balance">
-            Thin paste gets you mirroring. A bible gets you you.
-          </h2>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-surface/80 md:text-lg">
-            Anyone can paste a chat and hope. We build and keep a voice bible
-            so the assistant stays in your canon.
-          </p>
-          <div className="mt-10 grid gap-4 md:grid-cols-6">
-            <div className="panel bg-primary p-6 text-primary-fg md:col-span-3 md:row-span-2 md:p-8">
-              <h3 className="font-display text-2xl uppercase md:text-3xl">
-                Keep your material
-              </h3>
-              <p className="mt-4 text-base leading-relaxed md:text-lg">
-                Chats, writing, skills, notes. The stuff that already sounds
-                like you. That&apos;s the input. Not a thin prompt.
-              </p>
-            </div>
-            <div className="panel bg-secondary p-6 text-secondary-fg md:col-span-3">
-              <h3 className="font-display text-xl uppercase">Build the bible</h3>
-              <p className="mt-3 text-sm leading-relaxed md:text-base">
-                Profile and examples live in files you can edit. The assistant
-                stays in your canon. It doesn&apos;t invent a second person.
-              </p>
-            </div>
-            <div className="panel bg-tertiary p-6 text-tertiary-fg md:col-span-3">
-              <h3 className="font-display text-xl uppercase">Ship the piece</h3>
-              <p className="mt-3 text-sm leading-relaxed md:text-base">
-                The check is simple: does this sound like you, or like
-                ChatGPT? We care what actually went out.
-              </p>
-            </div>
-          </div>
-        </PageSection>
-      </section>
+      <OfferLadder />
 
       <PageSection>
         <SplitFeature
