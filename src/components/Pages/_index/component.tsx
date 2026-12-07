@@ -48,18 +48,18 @@ export const IndexPage: PageComponentType = () => {
             Macovin
           </p>
           <h1 className="animate-fade-up-delay mt-5 max-w-2xl font-display text-2xl uppercase leading-tight text-surface md:text-3xl text-balance">
-            Content in your voice. Not AI slop.
+            Messy expertise and drifting specs, turned into repos and sites you own
           </h1>
           <p className="animate-fade-up-late mt-4 max-w-lg text-base leading-relaxed text-surface/85 md:text-lg text-pretty">
-            Your chats, writing, skills, and notes become a bible so the next
-            piece sounds like you. Meanwhile is how we keep it.
+            We stand up the voice, the site, or the rails once. You keep the
+            files. Meanwhile is the factory that ships that habit.
           </p>
           <div className="animate-fade-up-late mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <Button to="/contact" className="no-underline">
               Talk to us
             </Button>
-            <Button to="/about" variant="secondary" className="no-underline">
-              How we work
+            <Button href="#offers" variant="secondary" className="no-underline">
+              See the sizes
             </Button>
           </div>
           <div className="mt-8">
