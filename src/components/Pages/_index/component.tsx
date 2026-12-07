@@ -1,5 +1,6 @@
 import { PageComponentType } from '@/lib/types';
 import { PageShell } from '@/components/Organisms/PageShell';
+import { ProblemSection } from '@/components/Organisms/ProblemSection';
 import { Button } from '@/components/Atoms/Button';
 import { Photo, PhotoCredit } from '@/components/Atoms/Photo';
 import { SplitFeature } from '@/components/Organisms/SplitFeature';
@@ -68,25 +69,7 @@ export const IndexPage: PageComponentType = () => {
         </div>
       </section>
 
-      <PageSection>
-        <SplitFeature
-          photo="homeTogether"
-          eyebrow="Who it’s for"
-          title="You already talk to AI. Then the draft ruins it."
-        >
-          <p>
-            You know how you use AI to talk through philosophy, religion,
-            whatever&apos;s on your mind? You get somewhere worth sharing. So
-            you ask for a blog post. You read it. It&apos;s terrible. Obvious
-            AI slop. You might as well have written it yourself.
-          </p>
-          <p>
-            That&apos;s who this is for. People who think with AI and want the
-            next piece to sound like them. If we don&apos;t know something yet,
-            we say so.
-          </p>
-        </SplitFeature>
-      </PageSection>
+      <ProblemSection />
 
       <section className="border-y-[3px] border-ink bg-band-dusk text-surface">
         <PageSection>
