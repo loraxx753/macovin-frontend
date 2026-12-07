@@ -20,7 +20,7 @@ const extraCopy: Record<
 > = {
   'shimmering-stars': {
     forWhom:
-      'Proof the factory ships. Not a demo. Not a pitch deck slide. Same shop that holds a voice bible when that’s the job.',
+      'Proof the factory ships. Not a demo. Not a pitch deck slide. Same shop that holds a voice repo when that’s the job.',
     detail:
       'What shipped: production sign-in (Google and GitHub), crash reporting, and page views with no private birth-chart data in the analytics. Smaller stopwatch: local run, tickets, commit, production under three minutes.',
   },

@@ -288,7 +288,7 @@ export const ContactPage: PageComponentType = () => {
             </li>
             <li>
               <span className="font-display text-lg uppercase text-ink">
-                Something that fits the bible habit
+                Something that fits the voice-repo habit
               </span>
               <p className="mt-1">
                 Keep the material. Build the profile. Ship the piece. That&apos;s

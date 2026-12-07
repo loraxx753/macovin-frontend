@@ -15,7 +15,7 @@ const habits = [
     span: 'md:col-span-2',
   },
   {
-    title: 'Build the bible',
+    title: 'Build the voice repo',
     body: 'Profile and examples live in files you can edit. The assistant stays in your canon. It doesn’t invent a second person.',
     tone: 'bg-secondary text-secondary-fg',
     span: 'md:col-span-1',
@@ -35,9 +35,9 @@ const faqs = [
       'Nah. Small company. Meanwhile is the factory. We sell voice content and try not to ship drafts that sound like ChatGPT.',
   },
   {
-    question: 'Why a voice bible?',
+    question: 'Why a voice repo?',
     answer:
-      'Because a thin paste is mirroring. A real bible keeps the next piece in your canon, the way project rules keep a show from inventing a second lead.',
+      'Because a thin paste is mirroring. A real voice repo keeps the next piece in your canon, the way project rules keep a show from inventing a second lead.',
   },
 ] as const;
 
@@ -78,7 +78,7 @@ export const AboutPage: PageComponentType = () => {
           <p>
             The meaning was in the chat. The draft didn&apos;t keep the person.
             Thin context is mirroring. The model guesses a generic &quot;good
-            post&quot; because it never had a bible for you.
+            post&quot; because it never had a voice repo for you.
           </p>
           <p>
             Real talk: we&apos;re not trying to prompt better. We&apos;re trying
@@ -119,7 +119,7 @@ export const AboutPage: PageComponentType = () => {
           </p>
           <p>
             Have you ever pasted a chat, gotten slop, and tried again with a
-            longer prompt? Yeah. If the bible is the story, you can skip that.
+            longer prompt? Yeah. If the voice repo is the story, you can skip that.
           </p>
         </SplitFeature>
       </PageSection>
