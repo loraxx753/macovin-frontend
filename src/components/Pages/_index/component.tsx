@@ -122,8 +122,9 @@ export const IndexPage: PageComponentType = () => {
               </h2>
               <p className="mt-4 text-base leading-relaxed md:text-lg text-pretty">
                 Shimmering Stars ships from the same shop. Sites stay later /
-                secondary. The front door this season is voice content. We
-                haven&apos;t named dollars.
+                secondary. The front door this season is voice content. List
+                prices are published asks. Stranger closes at list are still
+                untested.
               </p>
             </div>
             <Button to="/work" variant="tertiary" className="no-underline shrink-0">

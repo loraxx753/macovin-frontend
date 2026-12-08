@@ -120,8 +120,8 @@ export const ContactPage: PageComponentType = () => {
         <SectionIntro as="h1" eyebrow="Contact" title="Say hello">
           <p>
             Got chats, drafts, or notes that already sound like you? Send the
-            messy version. We&apos;ll say what fits. We haven&apos;t named
-            dollars.
+            messy version. We&apos;ll say which size fits. List prices live on
+            the home ladder.
           </p>
         </SectionIntro>
 
