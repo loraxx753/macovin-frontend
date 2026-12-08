@@ -101,6 +101,12 @@ either way.
 Backend CORS defaults already allow `http://localhost:5173`. If you change the
 dev port, add it to the backend `CORS_ORIGINS` list.
 
+## Day-2 ownership
+
+After stand-up, operators should start with
+[`docs/day-2-runbook.md`](docs/day-2-runbook.md): source of truth, ticket → PR →
+Done, local gates, CI, Railway on `main`, and the clean-exit checklist.
+
 ## Notes
 
 - Do not invent prices, dates, or bridge amounts on the site.

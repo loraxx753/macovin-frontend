@@ -14,6 +14,7 @@ Scope: this file applies to all work under macovin-frontend/.
 - Lint: `npm run lint`
 - Build: `npm run build`
 - Serve the build: `npm start`
+- Day-2 handoff: [`docs/day-2-runbook.md`](docs/day-2-runbook.md)
 
 ## Architecture Notes
 - Browser routing (`/work`, not `/#/work`). The server must send `index.html` for every path; `serve -s`, the dev server, and the `Staticfile` do.
