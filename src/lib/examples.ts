@@ -15,20 +15,20 @@ export const siteExamples: SiteExample[] = [
     status: 'shipped',
     url: 'https://shimmeringstars.org',
     summary:
-      'A live astrology site we already run in the same factory. Birth charts and the product week around them. It shipped. Factory proof, not this season’s voice invoice.',
+      'A live astrology site we already run in the same factory. Birth charts and the product week around them. It shipped. Live factory proof by product name.',
   },
   {
     id: 'elder-care',
     title: 'Elder care (end of life)',
     status: 'idea',
     summary:
-      'Later / secondary site idea. One place with what you need when you’re caring for someone at the end of life. Not a clinic. Not a sales funnel. Not this season’s front door.',
+      'Later / secondary site idea. One place with what you need when you’re caring for someone at the end of life. Not a clinic. Not a sales funnel.',
   },
   {
     id: 'texas-workers-rights',
     title: 'Texas workers’ rights (nurses first)',
     status: 'idea',
     summary:
-      'Later / secondary site idea. Real answers for specific Texas jobs, starting with nurses. Plain language. Not a law firm. Not this season’s front door.',
+      'Later / secondary site idea. Real answers for specific Texas jobs, starting with nurses. Plain language. Not a law firm.',
   },
 ];

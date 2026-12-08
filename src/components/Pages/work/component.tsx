@@ -20,19 +20,19 @@ const extraCopy: Record<
 > = {
   'shimmering-stars': {
     forWhom:
-      'Proof the factory ships. Not a demo. Not a pitch deck slide. Same shop that holds a voice repo when that’s the job.',
+      'Factory proof by public product name. Same shop that stands up Studio and Engineering work.',
     detail:
       'What shipped: production sign-in (Google and GitHub), crash reporting, and page views with no private birth-chart data in the analytics. Smaller stopwatch: local run, tickets, commit, production under three minutes.',
   },
   'elder-care': {
     forWhom:
-      'Later / secondary. For the person holding it together when someone in the family is dying. Not this season’s front door.',
+      'Later / secondary site idea. Situation shape only. Off the cold offer menu.',
     detail:
       'If we build it: what to ask, what to expect, where the forms and numbers are, how to keep relatives from talking past each other. Plain language. Readable when you’re wiped.',
   },
   'texas-workers-rights': {
     forWhom:
-      'Later / secondary. For people in specific Texas jobs who need real answers. Nurses first. Not this season’s front door.',
+      'Later / secondary site idea. Situation shape only. Off the cold offer menu.',
     detail:
       'If we build it: what you can refuse, what has to be in writing, who to call, and how hospital vs clinic vs agency changes it.',
   },
@@ -51,9 +51,10 @@ export const WorkPage: PageComponentType = () => {
         <PageSection className="pb-8 md:pb-10">
           <SectionIntro as="h1" eyebrow="Work" title="Factory proof (sites later)">
             <p>
-              Voice content is the front door this season. What&apos;s below is
-              factory proof and later / secondary site ideas. One already
-              shipped. The rest say so. No fake “portfolio” theater.
+              Shipped products show up by public name as live factory proof.
+              Everything else is a later / secondary site idea and says so. Home
+              has the Studio and Engineering sizes. This shelf is proof and
+              ideas, not named-person cases.
             </p>
           </SectionIntro>
         </PageSection>
@@ -144,11 +145,11 @@ export const WorkPage: PageComponentType = () => {
       <section className="border-t-[3px] border-ink bg-band-dusk text-surface">
         <PageSection>
           <h2 className="max-w-2xl font-display text-3xl uppercase tracking-tight text-primary md:text-4xl text-balance">
-            Got chats and notes that already sound like you?
+            Ready for a size on the ladder?
           </h2>
           <p className="mt-4 max-w-xl text-base leading-relaxed text-surface/80 md:text-lg text-pretty">
-            That&apos;s the front door. Tell us. List prices live on the home
-            ladder. Messy notes welcome.
+            Studio stand-ups or Engineering rails. Tell us which shape fits.
+            List prices live on the home ladder. Messy notes welcome.
           </p>
           <div className="mt-8">
             <Button to="/contact" className="no-underline">
