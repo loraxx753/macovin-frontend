@@ -31,10 +31,21 @@ Scope: this file applies to all work under macovin-frontend/.
 
 ## Working Rules for Agents
 - Match the company voice from [macovin/AGENTS.md](https://github.com/loraxx753/macovin/blob/master/AGENTS.md): contractions, plain sentences, no em dashes.
-- This season’s ridge (hard to misread): we sell **voice content**; Meanwhile
-  keeps the **voice repo** (chats → profile → piece); **sites** are later /
-  secondary on the Work page. Prefer "voice repo" over "bible" in all copy.
-  See company [PLAN.md](https://github.com/loraxx753/macovin/blob/master/PLAN.md).
-- Do not invent prices, dates, or bridge amounts on the site.
-- Shimmering Stars is live factory proof. The other Work examples are later /
-  secondary site ideas and say so.
+- Before drafting or rewriting public UI copy, read the Offer Site voice notes
+  (and the myself/repo voice parse they build on) in the brand-identity briefs:
+  `briefs/offer-site-voice-notes.md`, `briefs/offer-site-voice-parse.md`. Prefer
+  **voice repo** over "bible" in all copy.
+- This season’s ridge (hard to misread): **two tracks**. **StudioTrack** is
+  Small / Medium / Large (voice repo, site stamp, brand that holds).
+  **EngineeringTrack** is XL (spec-driven rails, paid discovery, Day-2 exit).
+  Macovin is who you pay. Meanwhile is the factory. Work page is a proof shelf
+  (Shimmering Stars by public product name) plus later / secondary site ideas.
+  Do not frame the company site as voice-only season front door.
+- Anonymization: public copy names no people, companies, or industries. Home
+  TestCases stay situation shapes. Work may name shipped products; it does not
+  sell named-person case studies. No Founder OS / RSD / XXL-as-cold-menu.
+- Dollars: only list prices and honesty labels from the Offer Site claim sheet
+  (`briefs/offer-site-claim-sheet.md`). Do not invent prices, dates, bridge
+  amounts, stranger closes, or payback claims past that sheet.
+- Shared words for new home sections: `briefs/offer-site-shared-vocabulary.md`.
+  Company plan context: [PLAN.md](https://github.com/loraxx753/macovin/blob/master/PLAN.md).
