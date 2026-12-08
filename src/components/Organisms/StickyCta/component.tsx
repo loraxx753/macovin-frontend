@@ -28,7 +28,7 @@ export function StickyCta() {
   return (
     <div
       className={cn(
-        'pointer-events-none fixed inset-x-0 bottom-0 z-40 transition duration-200 md:hidden',
+        'pointer-events-none fixed inset-x-0 bottom-0 z-20 transition duration-200 md:hidden',
         visible ? 'translate-y-0 opacity-100' : 'translate-y-full opacity-0',
       )}
       aria-hidden={!visible}

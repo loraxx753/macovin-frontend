@@ -21,7 +21,9 @@ export function CaseCard({
     <article className="panel flex flex-col border-[3px] border-ink bg-surface p-6 text-ink md:p-8">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
         <p className="eyebrow">{size}</p>
-        <p className="font-display text-2xl text-primary">{price}</p>
+        <p className="inline-block border-[3px] border-ink bg-primary px-2 font-display text-2xl text-primary-fg">
+          {price}
+        </p>
       </div>
       <h3 className="mt-3 font-display text-2xl uppercase">{title}</h3>
       <dl className="mt-6 space-y-4 text-sm leading-relaxed md:text-base">

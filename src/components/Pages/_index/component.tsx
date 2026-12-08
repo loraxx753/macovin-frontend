@@ -72,7 +72,7 @@ export const IndexPage: PageComponentType = () => {
             </Button>
           </div>
           <div className="mt-8">
-            <PhotoCredit id="heroHome" className="text-surface/55" />
+            <PhotoCredit id="heroHome" className="text-surface/70" />
           </div>
         </div>
       </section>
@@ -113,12 +113,18 @@ export const IndexPage: PageComponentType = () => {
         </SplitFeature>
       </PageSection>
 
-      <section className="border-y-[3px] border-ink bg-atmosphere">
-        <PageSection>
+      <section
+        aria-labelledby="proof-heading"
+        className="border-y-[3px] border-ink bg-atmosphere"
+      >
+        <PageSection as="div">
           <div className="panel flex flex-col gap-6 bg-primary p-6 md:flex-row md:items-end md:justify-between md:p-10">
             <div className="max-w-2xl text-primary-fg">
               <p className="eyebrow text-ink">Proof</p>
-              <h2 className="mt-3 font-display text-3xl uppercase tracking-tight md:text-4xl text-balance">
+              <h2
+                id="proof-heading"
+                className="mt-3 font-display text-3xl uppercase tracking-tight md:text-4xl text-balance"
+              >
                 Factory is live. Voice jobs come next.
               </h2>
               <p className="mt-4 text-base leading-relaxed md:text-lg text-pretty">
@@ -143,10 +149,16 @@ export const IndexPage: PageComponentType = () => {
         <FaqList items={faqs} className="mt-8" />
       </PageSection>
 
-      <section className="border-t-[3px] border-ink bg-band-dusk text-surface">
-        <PageSection>
+      <section
+        aria-labelledby="close-heading"
+        className="border-t-[3px] border-ink bg-band-dusk text-surface"
+      >
+        <PageSection as="div">
           <p className="eyebrow text-primary">Next step</p>
-          <h2 className="mt-3 max-w-2xl font-display text-3xl uppercase tracking-tight text-primary md:text-4xl text-balance">
+          <h2
+            id="close-heading"
+            className="mt-3 max-w-2xl font-display text-3xl uppercase tracking-tight text-primary md:text-4xl text-balance"
+          >
             Got chats and notes that already sound like you?
           </h2>
           <p className="mt-4 max-w-xl text-base leading-relaxed text-surface/80 md:text-lg text-pretty">
