@@ -2,6 +2,7 @@ import { PageComponentType } from '@/lib/types';
 import { PageShell } from '@/components/Organisms/PageShell';
 import { ProblemSection } from '@/components/Organisms/ProblemSection';
 import { OfferLadder } from '@/components/Organisms/OfferLadder';
+import { TestCases } from '@/components/Organisms/TestCases';
 import { Button } from '@/components/Atoms/Button';
 import { Photo, PhotoCredit } from '@/components/Atoms/Photo';
 import { SplitFeature } from '@/components/Organisms/SplitFeature';
@@ -73,6 +74,8 @@ export const IndexPage: PageComponentType = () => {
       <ProblemSection />
 
       <OfferLadder />
+
+      <TestCases />
 
       <PageSection>
         <SplitFeature
