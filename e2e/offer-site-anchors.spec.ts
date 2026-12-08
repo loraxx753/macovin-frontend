@@ -12,7 +12,7 @@ test.describe('Offer Site home anchors', () => {
   test('hash links land on the offer sections', async ({ page }) => {
     for (const id of ['problem', 'offers', 'cases'] as const) {
       await page.goto(`/#${id}`);
-      await expect(page.locator(`#${id}`)).toBeVisible();
+      await expect(page.locator(`#${id}`)).toBeInViewport();
     }
   });
 });
