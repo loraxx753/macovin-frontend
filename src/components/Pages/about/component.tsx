@@ -9,20 +9,20 @@ import { FaqList } from '@/components/Molecules/FaqList';
 
 const habits = [
   {
-    title: 'Keep your material',
-    body: 'Chats, writing, skills, notes. The stuff that already sounds like you. That’s the input. Not a thin paste.',
+    title: 'Name it once',
+    body: 'Broken asks should sound wrong to the whole room. We lock the meaning in files people and agents can share, so the next seat does not restart telephone.',
     tone: 'bg-primary text-primary-fg',
     span: 'md:col-span-2',
   },
   {
-    title: 'Build the voice repo',
-    body: 'Profile and examples live in files you can edit. The assistant stays in your canon. It doesn’t invent a second person.',
+    title: 'Stand up the track',
+    body: 'StudioTrack for voice, site, and brand stand-ups. EngineeringTrack for spec-driven rails. Fixed scope. You keep the repo.',
     tone: 'bg-secondary text-secondary-fg',
     span: 'md:col-span-1',
   },
   {
-    title: 'Ship the piece',
-    body: 'Talk without a draft that sounds like you is just talk. We care what actually went out, and whether anyone clocks it as slop.',
+    title: 'Hand over the keys',
+    body: 'Day-2 owner gets files they can edit. Clean exit. No retainer trap baked into the list.',
     tone: 'bg-tertiary text-tertiary-fg',
     span: 'md:col-span-1',
   },
@@ -32,12 +32,17 @@ const faqs = [
   {
     question: 'Is Macovin a big agency?',
     answer:
-      'Nah. Small company. Meanwhile is the factory. We sell voice content and try not to ship drafts that sound like ChatGPT.',
+      'Nah. Small company. Meanwhile is the factory. Macovin is who you pay. We stand up voice, sites, brand systems, or engineering rails you own.',
+  },
+  {
+    question: 'What are the two tracks?',
+    answer:
+      'StudioTrack is Small, Medium, and Large: voice repo, site stamp, brand that holds. EngineeringTrack is XL: shared language, Gherkin, Storybook, Playwright, WCAG, and CI with a clean Day-2 exit. List prices live on the home ladder.',
   },
   {
     question: 'Why a voice repo?',
     answer:
-      'Because a thin paste is mirroring. A real voice repo keeps the next piece in your canon, the way project rules keep a show from inventing a second lead.',
+      'A thin paste is mirroring. A voice repo keeps the next piece in your canon, the same way a shared lock keeps a room from inventing a second meaning of done.',
   },
 ] as const;
 
@@ -59,36 +64,79 @@ export const AboutPage: PageComponentType = () => {
           </h1>
           <p className="mt-4 max-w-xl text-base leading-relaxed text-surface/85 md:text-lg text-pretty">
             Macovin&apos;s a small company. Meanwhile&apos;s the factory. We
-            sell content in your voice. We try not to ship AI slop.
-            (You&apos;ve read that draft. We know.)
+            stand up the voice, the site, or the rails once. You keep the
+            files.
           </p>
           <PhotoCredit id="aboutPath" className="text-surface/50" />
         </div>
       </section>
 
       <PageSection>
-        <SectionIntro title="You’ve read that draft">
+        <SectionIntro title="The broken ask should sound wrong">
           <p>
-            You got somewhere worth sharing with AI. Then you asked for a blog
-            post. It came back with tells all over the place. That&apos;s
-            telephone with a different costume.
+            Everybody already knows when an ask can&apos;t work. Usually only
+            one seat says so. Everybody else nods. Somebody writes it down. The
+            build pays for it.
           </p>
         </SectionIntro>
         <div className="mt-10 max-w-3xl space-y-5 text-base leading-relaxed text-ink-muted md:text-lg text-pretty">
           <p>
-            The meaning was in the chat. The draft didn&apos;t keep the person.
-            Thin context is mirroring. The model guesses a generic &quot;good
-            post&quot; because it never had a voice repo for you.
+            AI didn&apos;t invent that meeting. It replaced the seat that said
+            &quot;that can&apos;t work&quot; with &quot;no problem boss,&quot;
+            then of course didn&apos;t deliver. Same broken ask. Nobody heard
+            the refusal when it mattered.
           </p>
           <p>
-            Real talk: we&apos;re not trying to prompt better. We&apos;re trying
-            to keep who you are in the room. If we don&apos;t know yet, we say
-            that.
+            We name the thing once. Keep it in files the Day-2 owner can edit.
+            Make people and agents stay in that canon. Hand over the keys. If
+            we don&apos;t know yet, we say that.
           </p>
         </div>
       </PageSection>
 
-      <section className="border-y-[3px] border-ink bg-surface-2">
+      <section className="border-y-[3px] border-ink bg-band-dusk text-surface">
+        <PageSection>
+          <p className="eyebrow text-primary">Two tracks</p>
+          <h2 className="mt-3 max-w-3xl font-display text-3xl uppercase tracking-tight md:text-4xl text-balance">
+            Studio for stand-ups. Engineering for rails.
+          </h2>
+          <p className="mt-4 max-w-2xl text-base leading-relaxed text-surface/80 md:text-lg text-pretty">
+            Same factory habit on both tracks. Fixed scope. Clean handoff. List
+            prices on the home ladder.
+          </p>
+          <div className="mt-10 grid gap-4 md:grid-cols-2">
+            <article className="panel bg-surface p-6 text-ink md:p-8">
+              <p className="eyebrow">StudioTrack</p>
+              <h3 className="mt-3 font-display text-2xl uppercase">
+                Voice, site, brand
+              </h3>
+              <p className="mt-4 text-sm leading-relaxed text-ink-muted md:text-base">
+                Small through Large. Stand up a voice repo, stamp it into a
+                lasting site, or map brand across the touchpoints that matter.
+                One-time stand-ups. You own the files.
+              </p>
+            </article>
+            <article className="panel bg-surface p-6 text-ink md:p-8">
+              <p className="eyebrow">EngineeringTrack</p>
+              <h3 className="mt-3 font-display text-2xl uppercase">
+                Spec-driven rails
+              </h3>
+              <p className="mt-4 text-sm leading-relaxed text-ink-muted md:text-base">
+                XL. Shared domain language, acceptance stories, Storybook,
+                Playwright, WCAG, and CI so people and agents ship from the same
+                lock. Paid discovery first. Day-2 exit.
+              </p>
+            </article>
+          </div>
+          <div className="mt-8">
+            <Button href="/#offers" className="no-underline">
+              See the sizes
+            </Button>
+          </div>
+        </PageSection>
+      </section>
+
+      <section className="border-b-[3px] border-ink bg-surface-2">
         <PageSection>
           <p className="eyebrow">Three habits</p>
           <div className="mt-8 grid gap-4 md:grid-cols-2">
@@ -118,8 +166,9 @@ export const AboutPage: PageComponentType = () => {
             to say “I don’t know yet.” Including whoever has to report up.
           </p>
           <p>
-            Have you ever pasted a chat, gotten slop, and tried again with a
-            longer prompt? Yeah. If the voice repo is the story, you can skip that.
+            Paste can get a first draft. Canon that holds is the hard part. We
+            stand that up once so the next piece, page, or sprint stays in the
+            same lock.
           </p>
         </SplitFeature>
       </PageSection>
@@ -137,8 +186,8 @@ export const AboutPage: PageComponentType = () => {
             Want more detail?
           </h2>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-surface/80 md:text-lg text-pretty">
-            Company docs are on GitHub. The factory is Meanwhile. This site is
-            the front door for voice content. If that fits, tell us.
+            Company docs are on GitHub. The factory is Meanwhile. Home has the
+            sizes and list prices. If that fits, tell us.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Button
