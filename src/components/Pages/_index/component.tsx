@@ -72,7 +72,7 @@ export const IndexPage: PageComponentType = () => {
             </Button>
           </div>
           <div className="mt-8">
-            <PhotoCredit id="heroHome" className="text-surface/70" />
+            <PhotoCredit id="heroHome" className="text-surface" />
           </div>
         </div>
       </section>
