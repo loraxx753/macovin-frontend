@@ -11,9 +11,12 @@ const rails = [
 
 export function EngineeringTrack() {
   return (
-    <div>
+    <section aria-labelledby="engineering-heading">
       <p className="eyebrow text-primary">EngineeringTrack</p>
-      <h2 className="mt-3 max-w-3xl font-display text-3xl uppercase tracking-tight md:text-4xl text-balance">
+      <h2
+        id="engineering-heading"
+        className="mt-3 max-w-3xl font-display text-3xl uppercase tracking-tight md:text-4xl text-balance"
+      >
         Spec-driven rails. You keep the repo.
       </h2>
       <p className="mt-4 max-w-2xl text-base leading-relaxed text-surface/80 md:text-lg text-pretty">
@@ -28,7 +31,9 @@ export function EngineeringTrack() {
           <h3 className="mt-3 font-display text-2xl uppercase">
             Spec-driven engineering rails
           </h3>
-          <p className="mt-2 font-display text-3xl text-primary">$100,000</p>
+          <p className="mt-2 inline-block w-fit border-[3px] border-ink bg-primary px-2 font-display text-3xl text-primary-fg">
+            $100,000
+          </p>
           <p className="mt-4 text-sm leading-relaxed text-ink-muted md:text-base">
             Paid discovery is 10–15% of the build, credited toward the build if
             you proceed. Rough class $10,000–$15,000 before a full XL commit.
@@ -51,6 +56,6 @@ export function EngineeringTrack() {
           Talk about XL
         </Button>
       </div>
-    </div>
+    </section>
   );
 }

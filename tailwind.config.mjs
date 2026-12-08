@@ -13,6 +13,7 @@ export default {
           DEFAULT: 'hsl(var(--secondary) / <alpha-value>)',
           soft: 'hsl(var(--secondary-soft) / <alpha-value>)',
           fg: 'hsl(var(--secondary-fg) / <alpha-value>)',
+          ink: 'hsl(var(--secondary-ink) / <alpha-value>)',
         },
         tertiary: {
           DEFAULT: 'hsl(var(--tertiary) / <alpha-value>)',

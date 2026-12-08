@@ -31,11 +31,15 @@ export function OfferLadder({ engineeringSlot }: Props) {
   return (
     <section
       id="offers"
+      aria-labelledby="offers-heading"
       className="scroll-mt-24 border-y-[3px] border-ink bg-band-dusk text-surface"
     >
-      <PageSection>
+      <PageSection as="div">
         <p className="eyebrow text-primary">StudioTrack</p>
-        <h2 className="mt-3 max-w-3xl font-display text-3xl uppercase tracking-tight md:text-4xl text-balance">
+        <h2
+          id="offers-heading"
+          className="mt-3 max-w-3xl font-display text-3xl uppercase tracking-tight md:text-4xl text-balance"
+        >
           Fixed sprints. You keep the files.
         </h2>
         <p className="mt-4 max-w-2xl text-base leading-relaxed text-surface/80 md:text-lg text-pretty">
@@ -53,7 +57,7 @@ export function OfferLadder({ engineeringSlot }: Props) {
               <h3 className="mt-3 font-display text-2xl uppercase">
                 {tier.title}
               </h3>
-              <p className="mt-2 font-display text-3xl text-primary">
+              <p className="mt-2 inline-block w-fit border-[3px] border-ink bg-primary px-2 font-display text-3xl text-primary-fg">
                 {tier.price}
               </p>
               <p className="mt-4 flex-1 text-sm leading-relaxed text-ink-muted md:text-base">

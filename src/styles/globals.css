@@ -18,8 +18,9 @@
   --secondary: 196 100% 38%;
   --secondary-soft: 196 70% 90%;
   --secondary-fg: 0 0% 100%;
+  --secondary-ink: 196 100% 22%;
 
-  --tertiary: 2 86% 48%;
+  --tertiary: 2 86% 46%;
   --tertiary-soft: 2 80% 93%;
   --tertiary-fg: 0 0% 100%;
 
@@ -80,7 +81,7 @@
 
 @layer components {
   .eyebrow {
-    @apply font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-secondary;
+    @apply font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-secondary-ink;
   }
 
   .theme-rail {

@@ -4,11 +4,15 @@ export function ProblemSection() {
   return (
     <section
       id="problem"
+      aria-labelledby="problem-heading"
       className="scroll-mt-24 border-b-[3px] border-ink bg-atmosphere"
     >
-      <PageSection>
+      <PageSection as="div">
         <p className="eyebrow">The room</p>
-        <h2 className="mt-3 max-w-3xl font-display text-3xl uppercase tracking-tight md:text-4xl text-balance">
+        <h2
+          id="problem-heading"
+          className="mt-3 max-w-3xl font-display text-3xl uppercase tracking-tight md:text-4xl text-balance"
+        >
           Everybody already knows when an ask can&apos;t work
         </h2>
         <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink-muted md:text-lg text-pretty">
@@ -29,7 +33,7 @@ export function ProblemSection() {
               Nobody owns the lock.
             </p>
           </div>
-          <div className="panel bg-secondary p-6 text-secondary-fg md:p-8">
+          <div className="panel bg-secondary p-6 text-primary-fg md:p-8">
             <h3 className="font-display text-xl uppercase md:text-2xl">
               Why now
             </h3>

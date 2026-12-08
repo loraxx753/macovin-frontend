@@ -43,10 +43,17 @@ const cases = [
 
 export function TestCases() {
   return (
-    <section id="cases" className="scroll-mt-24 border-b-[3px] border-ink bg-atmosphere">
-      <PageSection>
+    <section
+      id="cases"
+      aria-labelledby="cases-heading"
+      className="scroll-mt-24 border-b-[3px] border-ink bg-atmosphere"
+    >
+      <PageSection as="div">
         <p className="eyebrow">Test cases</p>
-        <h2 className="mt-3 max-w-3xl font-display text-3xl uppercase tracking-tight md:text-4xl text-balance">
+        <h2
+          id="cases-heading"
+          className="mt-3 max-w-3xl font-display text-3xl uppercase tracking-tight md:text-4xl text-balance"
+        >
           Three shapes someone can shop
         </h2>
         <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink-muted md:text-lg text-pretty">
