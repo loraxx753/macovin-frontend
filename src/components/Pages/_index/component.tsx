@@ -11,24 +11,29 @@ import { FaqList } from '@/components/Molecules/FaqList';
 
 const faqs = [
   {
+    question: 'Can’t I just DIY this with ChatGPT?',
+    answer:
+      'Paste can get you a first draft. The hard part is a voice repo that still holds next week: cadence, boundaries, and what you refuse to sound like. We stand that up once so the next piece stays in your canon.',
+  },
+  {
+    question: 'Is this a retainer?',
+    answer:
+      'Studio sizes are one-time stand-ups. You walk away with the files and a clean handoff. After the canon holds, short pieces can be a quoted pack if you want more. No monthly trap baked into the list.',
+  },
+  {
+    question: 'Have people paid these list prices?',
+    answer:
+      'List prices are published asks on the ladder. We’ve run this loop and have live factory proof. A cheaper friend close proved the habit, not the list. Stranger closes at list are still untested.',
+  },
+  {
     question: 'What do you actually sell?',
     answer:
-      'Content in your voice. We use your chats, writing, skills, and notes so the next piece sounds like you, not like AI slop. Honestly, that’s the whole pitch.',
-  },
-  {
-    question: 'Is anything live yet?',
-    answer:
-      'The factory is. Shimmering Stars is live (astrology, same shop). Early voice-profile practice exists. A paid voice job isn’t on the books yet. We haven’t named dollars.',
-  },
-  {
-    question: 'What’s Meanwhile?',
-    answer:
-      'Meanwhile is the factory. Macovin is the company. Same voice-repo habit: chats and notes become a profile so the next piece stays in your canon.',
+      'Content in your voice. We use your chats, writing, skills, and notes so the next piece sounds like you. Macovin is who you pay. Meanwhile is the factory that keeps the voice-repo habit.',
   },
   {
     question: 'How do we start?',
     answer:
-      'Send the messy version. Chats, drafts, notes, whatever already sounds like you. We’ll read it and say what fits.',
+      'Send the messy version. Chats, drafts, notes, whatever already sounds like you. We’ll read it and say which size fits.',
   },
 ] as const;
 
