@@ -142,6 +142,24 @@ export const IndexPage: PageComponentType = () => {
         </h2>
         <FaqList items={faqs} className="mt-8" />
       </PageSection>
+
+      <section className="border-t-[3px] border-ink bg-band-dusk text-surface">
+        <PageSection>
+          <p className="eyebrow text-primary">Next step</p>
+          <h2 className="mt-3 max-w-2xl font-display text-3xl uppercase tracking-tight text-primary md:text-4xl text-balance">
+            Got chats and notes that already sound like you?
+          </h2>
+          <p className="mt-4 max-w-xl text-base leading-relaxed text-surface/80 md:text-lg text-pretty">
+            Send the messy version. We&apos;ll say which size fits. List prices
+            are on the ladder above. Messy notes welcome.
+          </p>
+          <div className="mt-8">
+            <Button to="/contact" className="no-underline">
+              Talk to us
+            </Button>
+          </div>
+        </PageSection>
+      </section>
     </PageShell>
   );
 };
