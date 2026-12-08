@@ -2,6 +2,38 @@ import type { StorybookConfig } from '@storybook/react-webpack5';
 import path from 'path';
 import type { Configuration, RuleSetRule } from 'webpack';
 
+function patchCssRules(rules: RuleSetRule[] | undefined) {
+  rules?.forEach((rule) => {
+    if (!rule || typeof rule !== 'object') return;
+
+    if ('oneOf' in rule && Array.isArray(rule.oneOf)) {
+      patchCssRules(rule.oneOf as RuleSetRule[]);
+      return;
+    }
+
+    if (!(rule.test instanceof RegExp) || !rule.test.test('file.css')) {
+      return;
+    }
+
+    // Replace Storybook's style/css-only chain so Tailwind + PostCSS run.
+    rule.use = [
+      require.resolve('style-loader'),
+      {
+        loader: require.resolve('css-loader'),
+        options: { importLoaders: 1 },
+      },
+      {
+        loader: require.resolve('postcss-loader'),
+        options: {
+          postcssOptions: {
+            plugins: ['tailwindcss', 'autoprefixer'],
+          },
+        },
+      },
+    ];
+  });
+}
+
 const config: StorybookConfig = {
   stories: ['../src/**/*.stories.@(ts|tsx)'],
   addons: ['@storybook/addon-essentials'],
@@ -56,6 +88,7 @@ const config: StorybookConfig = {
       });
     }
 
+    patchCssRules(rules);
     config.module = config.module ?? {};
     config.module.rules = rules;
 
