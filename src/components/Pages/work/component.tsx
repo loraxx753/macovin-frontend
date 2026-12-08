@@ -147,8 +147,8 @@ export const WorkPage: PageComponentType = () => {
             Got chats and notes that already sound like you?
           </h2>
           <p className="mt-4 max-w-xl text-base leading-relaxed text-surface/80 md:text-lg text-pretty">
-            That&apos;s the front door. Tell us. We haven&apos;t named dollars.
-            Messy notes welcome.
+            That&apos;s the front door. Tell us. List prices live on the home
+            ladder. Messy notes welcome.
           </p>
           <div className="mt-8">
             <Button to="/contact" className="no-underline">
