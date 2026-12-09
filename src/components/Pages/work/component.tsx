@@ -145,7 +145,7 @@ export const WorkPage: PageComponentType = () => {
       <section className="border-t-[3px] border-ink bg-band-dusk text-surface">
         <PageSection>
           <h2 className="max-w-2xl font-display text-3xl uppercase tracking-tight text-primary md:text-4xl text-balance">
-            Ready for a size on the ladder?
+            Got a size on the ladder that fits?
           </h2>
           <p className="mt-4 max-w-xl text-base leading-relaxed text-surface/80 md:text-lg text-pretty">
             Studio stand-ups or Engineering rails. Tell us which shape fits.
