@@ -54,7 +54,7 @@ export function TestCases() {
           id="cases-heading"
           className="mt-3 max-w-3xl font-display text-3xl uppercase tracking-tight md:text-4xl text-balance"
         >
-          Three shapes someone can shop
+          Shapes someone can shop
         </h2>
         <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink-muted md:text-lg text-pretty">
           Same habit at three sizes. Situation shapes only. List prices from the

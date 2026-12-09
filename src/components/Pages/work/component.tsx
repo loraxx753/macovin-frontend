@@ -34,7 +34,7 @@ const extraCopy: Record<
     forWhom:
       'Later / secondary site idea. Situation shape only. Off the cold offer menu.',
     detail:
-      'If we build it: what you can refuse, what has to be in writing, who to call, and how hospital vs clinic vs agency changes it.',
+      'If we build it: what you can refuse, what has to be in writing, who to call, and how the workplace type changes it.',
   },
 };
 

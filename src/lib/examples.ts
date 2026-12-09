@@ -19,16 +19,16 @@ export const siteExamples: SiteExample[] = [
   },
   {
     id: 'elder-care',
-    title: 'Elder care (end of life)',
+    title: 'Caring through the end',
     status: 'idea',
     summary:
-      'Later / secondary site idea. One place with what you need when you’re caring for someone at the end of life. Not a clinic. Not a sales funnel.',
+      'Later / secondary site idea. One place with what you need when you’re caring for someone at the end of life.',
   },
   {
     id: 'texas-workers-rights',
-    title: 'Texas workers’ rights (nurses first)',
+    title: 'Job rights, one role at a time',
     status: 'idea',
     summary:
-      'Later / secondary site idea. Real answers for specific Texas jobs, starting with nurses. Plain language. Not a law firm.',
+      'Later / secondary site idea. Real answers for a specific job, starting with one role. Plain language you can use under stress.',
   },
 ];

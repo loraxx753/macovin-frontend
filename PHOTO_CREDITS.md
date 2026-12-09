@@ -14,6 +14,6 @@ All photos are from [Unsplash](https://unsplash.com) and attributed in the UI.
 | `contact-desk.jpg` | Scott Graham | [photo](https://unsplash.com/photos/person-writing-on-notebook-1450101499163) |
 
 Home hero is everyday paperwork / getting clear information (not clinical).
-Work page keeps topic photos for Shimmering Stars, elder care, and workers’ rights.
+Work page keeps topic photos for Shimmering Stars, caring through the end, and job rights.
 
 Unsplash License: free to use; attribution appreciated (we credit on-page).

@@ -138,7 +138,7 @@ export const AboutPage: PageComponentType = () => {
 
       <section className="border-b-[3px] border-ink bg-surface-2">
         <PageSection>
-          <p className="eyebrow">Three habits</p>
+          <p className="eyebrow">Working habit</p>
           <div className="mt-8 grid gap-4 md:grid-cols-2">
             {habits.map((habit) => (
               <div
