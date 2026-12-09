@@ -14,7 +14,20 @@ Scope: this file applies to all work under macovin-frontend/.
 - Lint: `npm run lint`
 - Build: `npm run build`
 - Serve the build: `npm start`
+- E2E: `npm run test:e2e` (Playwright; `npx playwright install chromium` if browsers are missing)
+- Storybook: `npm run storybook` / `npm run build-storybook`
 - Day-2 handoff: [`docs/day-2-runbook.md`](docs/day-2-runbook.md)
+
+## Verify before PR (XL rails)
+This repo is EngineeringTrack sample rails. Before opening a PR, run the same gate CI runs locally and fix failures here:
+
+1. `npm run lint`
+2. `npx tsc --noEmit -p .`
+3. `npm run build`
+4. `npm run test:e2e`
+5. `npm run build-storybook`
+
+UI copy or layout changes also get a quick visual pass on the changed pages. Do not treat lint+build alone as enough.
 
 ## Architecture Notes
 - Browser routing (`/work`, not `/#/work`). The server must send `index.html` for every path; `serve -s`, the dev server, and the `Staticfile` do.
