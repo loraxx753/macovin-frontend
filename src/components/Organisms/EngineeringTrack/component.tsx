@@ -35,8 +35,9 @@ export function EngineeringTrack() {
             $100,000
           </p>
           <p className="mt-4 text-sm leading-relaxed text-ink-muted md:text-base">
-            Paid discovery is 10–15% of the build, credited toward the build if
-            you proceed. Rough class $10,000–$15,000 before a full XL commit.
+            Paid discovery is 10 to 15% of the build, credited toward the build
+            if you proceed. Rough class $10,000 to $15,000 before a full XL
+            commit.
           </p>
         </div>
         <ul className="grid flex-1 gap-2 sm:grid-cols-2 md:max-w-md">

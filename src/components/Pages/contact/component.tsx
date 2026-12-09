@@ -283,7 +283,7 @@ export const ContactPage: PageComponentType = () => {
               </span>
               <p className="mt-1">
                 Chats, writing, skills, notes. You want the next piece to sound
-                like you, not like ChatGPT. That&apos;s the front door.
+                like you. This season that&apos;s the front door.
               </p>
             </li>
             <li>
@@ -291,8 +291,8 @@ export const ContactPage: PageComponentType = () => {
                 Something that fits the voice-repo habit
               </span>
               <p className="mt-1">
-                Keep the material. Build the profile. Ship the piece. That&apos;s
-                the Meanwhile habit behind the voice work.
+                Keep the material. Build the profile. Ship the piece. Meanwhile
+                is the habit that keeps that lock.
               </p>
             </li>
             <li>
