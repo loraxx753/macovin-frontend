@@ -11,7 +11,7 @@ static `path`, `cn` utility, and Atoms / Molecules / Organisms folders.
 
 Pages:
 
-- **Home** (`/`) - voice content front door (not AI slop), Meanwhile as factory
+- **Home** (`/`) - voice content front door, Meanwhile as factory
 - **Work** (`/work`) - factory proof (Shimmering Stars) + later/secondary site ideas, from `src/lib/examples.ts`
 - **About** (`/about`) - chats → voice repo → piece; clock as proof
 - **Contact** (`/contact`) - `POST /api/contact`, mailto fallback if API is down or unset

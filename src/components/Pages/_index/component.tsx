@@ -24,7 +24,7 @@ const faqs = [
   {
     question: 'Have people paid these list prices?',
     answer:
-      'List prices are published asks on the ladder. We’ve run this loop and have live factory proof. A cheaper friend close proved the habit, not the list. Stranger closes at list are still untested.',
+      'List prices are published asks on the ladder. We’ve run this loop and have live factory proof. A cheaper friend close proved the habit. Stranger closes at list are still untested.',
   },
   {
     question: 'What do you actually sell?',
