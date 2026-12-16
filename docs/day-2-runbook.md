@@ -19,7 +19,7 @@ Macovin is who you pay. Meanwhile is the factory that keeps the habit.
 | Work page proof list | [`src/lib/examples.ts`](../src/lib/examples.ts) |
 | Contact API | [macovin-backend](https://github.com/loraxx753/macovin-backend) |
 
-Do not invent list prices, stranger closes, or named-person case studies past
+Do not publish list prices on the UI. Do not invent stranger closes or named-person case studies past
 the claim sheet and anonymization rules in `AGENTS.md`.
 
 ## Ticket → ship → Done

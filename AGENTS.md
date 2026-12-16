@@ -49,17 +49,19 @@ UI copy or layout changes also get a quick visual pass on the changed pages. Do 
   (and the myself/repo voice parse they build on) in the brand-identity briefs:
   `briefs/offer-site-voice-notes.md`, `briefs/offer-site-voice-parse.md`. Prefer
   **voice repo** over "bible" in all copy.
-- This season’s ridge (hard to misread): **two tracks**. **StudioTrack** is
-  Small / Medium / Large (voice repo, site stamp, brand that holds).
-  **EngineeringTrack** is XL (spec-driven rails, paid discovery, Day-2 exit).
-  Macovin is who you pay. Meanwhile is the factory. Work page is a proof shelf
-  (Shimmering Stars by public product name) plus later / secondary site ideas.
-  Do not frame the company site as voice-only season front door.
-- Anonymization: public copy names no people, companies, or industries. Home
-  TestCases stay situation shapes. Work may name shipped products; it does not
-  sell named-person case studies. No Founder OS / RSD / XXL-as-cold-menu.
-- Dollars: only list prices and honesty labels from the Offer Site claim sheet
-  (`briefs/offer-site-claim-sheet.md`). Do not invent prices, dates, bridge
-  amounts, stranger closes, or payback claims past that sheet.
+- This season’s ridge (hard to misread): **pitch site, no public dollars**.
+  Sizes Small → XXL as process chapters. **Macovin** is who you pay and the
+  **tip of the spear**. **Meanwhile** is the factory. Work is proof by size:
+  Small anonymous voice loop; Medium **Shimmering Stars** (clock: deliverables
+  getting faster); Large brand-persona **idea**; XL tip-of-spear + Meanwhile;
+  XXL pocket R&D (super-task + agent employees), not a cold buy. Later site
+  ideas stay labeled ideas. Do not credit Macovin for third-party Wix sites.
+- Anonymization: public copy names no people. Work may name shipped products
+  Macovin/Meanwhile actually ran (e.g. Shimmering Stars). No named-person case
+  studies. No Founder OS / RSD / XXL-as-cold-menu. No cast/persona names or
+  bookshelves on the public site.
+- Dollars: **do not publish list prices** on the UI. Conversation / SOW only,
+  from the Offer Site claim sheet (`briefs/offer-site-claim-sheet.md`). Do not
+  invent prices, dates, bridge amounts, stranger closes, or payback claims.
 - Shared words for new home sections: `briefs/offer-site-shared-vocabulary.md`.
   Company plan context: [PLAN.md](https://github.com/loraxx753/macovin/blob/master/PLAN.md).
