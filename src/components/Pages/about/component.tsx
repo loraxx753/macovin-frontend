@@ -9,14 +9,14 @@ import { FaqList } from '@/components/Molecules/FaqList';
 
 const habits = [
   {
-    title: 'Name it once',
-    body: 'Broken asks should sound wrong to the whole room. We lock the meaning in files people and agents can share, so the next seat does not restart telephone.',
+    title: 'Run it on our shop first',
+    body: "We use the same factory habit on our own work before we sell the stand-up. Voice repo practice and live rails on this site. If it doesn't hold for us, it doesn't leave the shop.",
     tone: 'bg-primary text-primary-fg',
     span: 'md:col-span-2',
   },
   {
-    title: 'Stand up the track',
-    body: 'StudioTrack for voice, site, and brand stand-ups. EngineeringTrack for spec-driven rails. Fixed scope. You keep the repo.',
+    title: 'Time what held',
+    body: 'Stand it up, run the clock, keep what worked. StudioTrack for voice, site, and brand. EngineeringTrack for spec-driven rails. Fixed scope. You keep the repo.',
     tone: 'bg-secondary text-secondary-fg',
     span: 'md:col-span-1',
   },
@@ -32,12 +32,12 @@ const faqs = [
   {
     question: 'Is Macovin a big agency?',
     answer:
-      'Nah. Small company. Meanwhile is the factory. Macovin is who you pay. We stand up voice, sites, brand systems, or engineering rails you own.',
+      'Nah. Small company. Meanwhile is the factory. Macovin is who you pay. We stand up a repo you own: voice, site, brand, or engineering rails.',
   },
   {
-    question: 'What are the two tracks?',
+    question: 'What are the sizes?',
     answer:
-      'StudioTrack is Small, Medium, and Large: voice repo, site stamp, brand that holds. EngineeringTrack is XL: shared language, Gherkin, Storybook, Playwright, WCAG, and CI with a clean Day-2 exit. List prices live on the home ladder.',
+      'Small through Large cover voice repo, site stamp, and brand that holds (tokens when that shape fits). XL is rails and gates as exhaust. XXL is pocket R&D: a lean super-task plus agent employees on tickets. Dollars stay in the conversation.',
   },
   {
     question: 'Why a voice repo?',
@@ -63,9 +63,9 @@ export const AboutPage: PageComponentType = () => {
             How we work
           </h1>
           <p className="mt-4 max-w-xl text-base leading-relaxed text-surface/85 md:text-lg text-pretty">
-            Macovin&apos;s a small company. Meanwhile&apos;s the factory. We
-            stand up the voice, the site, or the rails once. You keep the
-            files.
+            Macovin&apos;s a small company and the tip of the spear.
+            Meanwhile&apos;s the factory. We run the habit on our own shop
+            first, then stand the repo up once for you. You keep the files.
           </p>
           <PhotoCredit id="aboutPath" className="text-surface/50" />
         </div>
@@ -87,9 +87,15 @@ export const AboutPage: PageComponentType = () => {
             the refusal when it mattered.
           </p>
           <p>
-            We name the thing once. Keep it in files the Day-2 owner can edit.
+            We name the thing once. Keep it in a repo the Day-2 owner can edit.
             Make people and agents stay in that canon. Hand over the keys. If
             we don&apos;t know yet, we say that.
+          </p>
+          <p>
+            Same habit as a voice repo. Chats and notes stay private until you
+            promote them. What leaves should still sound like you. A room&apos;s
+            ask should still mean one thing. The listener changes. The gate
+            doesn&apos;t.
           </p>
         </div>
       </PageSection>
@@ -101,8 +107,8 @@ export const AboutPage: PageComponentType = () => {
             Studio for stand-ups. Engineering for rails.
           </h2>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-surface/80 md:text-lg text-pretty">
-            Same factory habit on both tracks. Fixed scope. Clean handoff. List
-            prices on the home ladder.
+            Same factory habit on both tracks. Fixed scope. Clean handoff.
+            Dollars stay in the conversation.
           </p>
           <div className="mt-10 grid gap-4 md:grid-cols-2">
             <article className="panel bg-surface p-6 text-ink md:p-8">
@@ -124,7 +130,7 @@ export const AboutPage: PageComponentType = () => {
               <p className="mt-4 text-sm leading-relaxed text-ink-muted md:text-base">
                 XL. Shared domain language, acceptance stories, Storybook,
                 Playwright, WCAG, and CI so people and agents ship from the same
-                lock. Paid discovery first. Day-2 exit.
+                lock. Day-2 exit. XXL is pocket R&amp;D, not a cold buy.
               </p>
             </article>
           </div>
@@ -167,8 +173,8 @@ export const AboutPage: PageComponentType = () => {
           </p>
           <p>
             Paste can get a first draft. Canon that holds is the hard part. We
-            stand that up once so the next piece, page, or sprint stays in the
-            same lock.
+            time that on our own work first, then stand it up once so the next
+            piece, page, or sprint stays in the same lock.
           </p>
         </SplitFeature>
       </PageSection>
@@ -187,7 +193,7 @@ export const AboutPage: PageComponentType = () => {
           </h2>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-surface/80 md:text-lg text-pretty">
             Company docs are on GitHub. The factory is Meanwhile. Home has the
-            sizes and list prices. If that fits, tell us.
+            sizes. Dollars stay in the conversation. If that fits, tell us.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Button

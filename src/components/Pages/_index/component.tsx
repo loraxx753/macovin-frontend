@@ -14,27 +14,27 @@ const faqs = [
   {
     question: 'Can’t I just DIY this with ChatGPT?',
     answer:
-      'Paste can get you a first draft. The hard part is a voice repo that still holds next week: cadence, boundaries, and what you refuse to sound like. We stand that up once so the next piece stays in your canon.',
+      'Paste can get you a first draft. The hard part is something that still holds next week: what you sound like, what you refuse to sound like, and which meaning of “done” is allowed. We stand that up once so the next piece stays yours.',
   },
   {
     question: 'Is this a retainer?',
     answer:
-      'Studio sizes are one-time stand-ups. You walk away with the files and a clean handoff. After the canon holds, short pieces can be a quoted pack if you want more. No monthly trap baked into the list.',
+      'Stand-ups are one-time. You walk away with the files and a clean handoff. After the voice holds, short pieces can be a quoted pack if you want more. No monthly trap baked into the list.',
   },
   {
-    question: 'Have people paid these list prices?',
+    question: 'Where are the prices?',
     answer:
-      'List prices are published asks on the ladder. We’ve run this loop and have live factory proof. A cheaper friend close proved the habit. Stranger closes at list are still untested.',
+      "On the site we show sizes and proof, not a price list. Talk to us and we name a fit. We've run this loop. Stranger closes at list are still untested.",
   },
   {
     question: 'What do you actually sell?',
     answer:
-      'Content in your voice. We use your chats, writing, skills, and notes so the next piece sounds like you. Macovin is who you pay. Meanwhile is the factory that keeps the voice-repo habit.',
+      'Files you own that keep your voice from drifting, and the same habit for a room that needs one meaning of the ask. Chats and notes become a piece that sounds like you. Macovin is who you pay. Meanwhile is the factory.',
   },
   {
     question: 'How do we start?',
     answer:
-      'Send the messy version. Chats, drafts, notes, whatever already sounds like you. We’ll read it and say which size fits.',
+      "Send the messy version: chats, drafts, notes, whatever already sounds like you, or the ask that keeps changing seats. Same as how we treat our own shop: real material first. We'll read it and say which size fits.",
   },
 ] as const;
 
@@ -57,11 +57,12 @@ export const IndexPage: PageComponentType = () => {
             Macovin
           </p>
           <h1 className="animate-fade-up-delay mt-5 max-w-2xl font-display text-2xl uppercase leading-tight text-surface md:text-3xl text-balance">
-            Messy expertise and drifting specs, turned into repos and sites you own
+            Messy chats and notes that already sound like the professional you
           </h1>
           <p className="animate-fade-up-late mt-4 max-w-lg text-base leading-relaxed text-surface/85 md:text-lg text-pretty">
-            We stand up the voice, the site, or the rails once. You keep the
-            files. Meanwhile is the factory that ships that habit.
+            We keep that in files you own, so the next piece still does, and so
+            a room still hears one meaning of the ask. Meanwhile is the factory
+            that ships the habit.
           </p>
           <div className="animate-fade-up-late mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <Button to="/contact" className="no-underline">
@@ -88,11 +89,12 @@ export const IndexPage: PageComponentType = () => {
           photo="aboutPath"
           reverse
           eyebrow="Meanwhile"
-          title="Macovin sells the voice. Meanwhile keeps the voice repo."
+          title="Macovin sells the stand-up. Meanwhile keeps the shop."
         >
           <p>
-            Same tooling, same habits. Want the longer version? About page and
-            the company docs. Or just ask. Curious beats a brochure every time.
+            This site is the pitch and the tip of the spear. Same tooling, same
+            habit. Want the longer version? The About page and the company docs
+            have it, or you can just ask.
           </p>
           <p>
             Factory code:{' '}
@@ -125,13 +127,13 @@ export const IndexPage: PageComponentType = () => {
                 id="proof-heading"
                 className="mt-3 font-display text-3xl uppercase tracking-tight md:text-4xl text-balance"
               >
-                Factory is live. Voice jobs come next.
+                We&apos;ve run this loop. The clock is still honest.
               </h2>
               <p className="mt-4 text-base leading-relaxed md:text-lg text-pretty">
-                Shimmering Stars ships from the same shop. Sites stay later /
-                secondary. The front door this season is voice content. List
-                prices are published asks. Stranger closes at list are still
-                untested.
+                Shimmering Stars is the Medium clock: deliverables getting
+                faster. Work also holds Small loop proof, a Large idea, and XL
+                as this tip-of-spear site plus Meanwhile. XXL is pocket R&amp;D.
+                Dollars stay in the conversation.
               </p>
             </div>
             <Button to="/work" variant="tertiary" className="no-underline shrink-0">
@@ -162,8 +164,8 @@ export const IndexPage: PageComponentType = () => {
             Got chats and notes that already sound like you?
           </h2>
           <p className="mt-4 max-w-xl text-base leading-relaxed text-surface/80 md:text-lg text-pretty">
-            Send the messy version. We&apos;ll say which size fits. List prices
-            are on the ladder above. Messy notes welcome.
+            Send the messy version, or the ask that keeps changing seats, and
+            we&apos;ll say which size fits. Dollars stay in that conversation.
           </p>
           <div className="mt-8">
             <Button to="/contact" className="no-underline">

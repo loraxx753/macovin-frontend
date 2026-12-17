@@ -5,21 +5,18 @@ import { ReactNode } from 'react';
 const studioSizes = [
   {
     size: 'Small',
-    price: '$7,500',
     title: 'Voice & knowledge repo',
-    body: 'Turn raw notes, chats, or research into a voice repo you own, plus a first piece that sounds like you.',
+    body: 'Turn raw notes, chats, or research into a voice repo you own, plus a first piece that still sounds like you. Proof on Work: an anonymous third-party loop (process only).',
   },
   {
     size: 'Medium',
-    price: '$12,000',
     title: 'Website / product stamp',
-    body: 'Includes Small. Stamp that canon into a lasting site or product-shaped deliverable you own.',
+    body: 'Includes Small. Stamp that canon into a lasting site or product-shaped deliverable you own. Proof on Work: Shimmering Stars, and the clock that shows deliverables getting faster.',
   },
   {
     size: 'Large',
-    price: '$30,000',
-    title: 'Brand & cohort system',
-    body: 'Includes Small and Medium. Map voice, cohorts, and messaging across the touchpoints that matter.',
+    title: 'Brand & brand-to-system',
+    body: 'Brand public persona across the touchpoints that matter, and design tokens into the theme when that shape fits. Token bridge is not in main yet. Proof on Work: anonymous brand-persona idea, not shipped.',
   },
 ] as const;
 
@@ -35,16 +32,17 @@ export function OfferLadder({ engineeringSlot }: Props) {
       className="scroll-mt-24 border-y-[3px] border-ink bg-band-dusk text-surface"
     >
       <PageSection as="div">
-        <p className="eyebrow text-primary">StudioTrack</p>
+        <p className="eyebrow text-primary">Sizes</p>
         <h2
           id="offers-heading"
           className="mt-3 max-w-3xl font-display text-3xl uppercase tracking-tight md:text-4xl text-balance"
         >
-          Fixed sprints. You keep the files.
+          Stand-ups by size. You keep the files.
         </h2>
         <p className="mt-4 max-w-2xl text-base leading-relaxed text-surface/80 md:text-lg text-pretty">
-          List prices for the Studio sizes. One-time stand-up, clean handoff,
-          no retainer trap.
+          Process chapters, not a price list. One-time stand-up, clean handoff,
+          no retainer trap. Talk to us and we name a fit. Dollars stay in the
+          conversation.
         </p>
 
         <div className="mt-10 grid gap-4 md:grid-cols-3">
@@ -57,9 +55,6 @@ export function OfferLadder({ engineeringSlot }: Props) {
               <h3 className="mt-3 font-display text-2xl uppercase">
                 {tier.title}
               </h3>
-              <p className="mt-2 inline-block w-fit border-[3px] border-ink bg-primary px-2 font-display text-3xl text-primary-fg">
-                {tier.price}
-              </p>
               <p className="mt-4 flex-1 text-sm leading-relaxed text-ink-muted md:text-base">
                 {tier.body}
               </p>

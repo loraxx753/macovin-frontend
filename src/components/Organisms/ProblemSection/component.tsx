@@ -17,8 +17,9 @@ export function ProblemSection() {
         </h2>
         <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink-muted md:text-lg text-pretty">
           That should sound wrong to the whole room. Usually only one seat says
-          so. Everybody else nods. Somebody writes it down. The build pays for
-          it.
+          so, everybody else nods, somebody writes it down, and the build pays
+          for it. The same thing happens to a voice: a thin paste turns into a
+          generic draft, and the person disappears.
         </p>
 
         <div className="mt-10 grid gap-4 md:grid-cols-3">
@@ -49,9 +50,10 @@ export function ProblemSection() {
               Why us
             </h3>
             <p className="mt-4 text-sm leading-relaxed md:text-base">
-              Name the thing once. Keep it in files the Day-2 owner can edit.
-              Make people and agents stay in that canon. Hand over the keys.
-              Macovin is who you pay. Meanwhile is the factory.
+              We run the factory habit on our own shop first. Stand it up, time
+              what held, keep that. Name once, files the Day-2 owner can edit,
+              people and agents in the same canon, then hand over the keys. A
+              reader still hears you. A room still hears one ask.
             </p>
           </div>
         </div>

@@ -119,9 +119,9 @@ export const ContactPage: PageComponentType = () => {
       <PageSection className="grid items-start gap-8 md:grid-cols-2 md:gap-x-14 md:gap-y-8 md:py-20">
         <SectionIntro as="h1" eyebrow="Contact" title="Say hello">
           <p>
-            Got chats, drafts, or notes that already sound like you? Send the
-            messy version. We&apos;ll say which size fits. List prices live on
-            the home ladder.
+            Got chats, drafts, or notes that already sound like you? Or an ask
+            that keeps changing seats? Send the messy version. We&apos;ll say
+            which size fits. Dollars stay in that conversation.
           </p>
         </SectionIntro>
 
@@ -279,7 +279,7 @@ export const ContactPage: PageComponentType = () => {
           <ul className="mt-10 space-y-5 border-t-[3px] border-ink pt-8 text-sm leading-relaxed text-ink-muted md:text-base">
             <li>
               <span className="font-display text-lg uppercase text-ink">
-                Voice content
+                Voice repo
               </span>
               <p className="mt-1">
                 Chats, writing, skills, notes. You want the next piece to sound
@@ -288,11 +288,11 @@ export const ContactPage: PageComponentType = () => {
             </li>
             <li>
               <span className="font-display text-lg uppercase text-ink">
-                Something that fits the voice-repo habit
+                Same habit, different listener
               </span>
               <p className="mt-1">
-                Keep the material. Build the profile. Ship the piece. Meanwhile
-                is the habit that keeps that lock.
+                A room that needs one meaning of done. A site or brand that has
+                to hold. Meanwhile is the factory that keeps that lock.
               </p>
             </li>
             <li>

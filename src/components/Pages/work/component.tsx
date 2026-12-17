@@ -9,7 +9,11 @@ import { PhotoCreditKey } from '@/lib/photos';
 import { cn } from '@/lib/utils';
 
 const photoById: Record<string, PhotoCreditKey> = {
+  'third-party-project': 'contactDesk',
   'shimmering-stars': 'workStars',
+  'brand-persona': 'homeTogether',
+  'tip-of-spear': 'aboutPath',
+  'rnd-employees': 'heroHome',
   'elder-care': 'workElder',
   'texas-workers-rights': 'workNurses',
 };
@@ -18,11 +22,33 @@ const extraCopy: Record<
   string,
   { forWhom: string; detail: string }
 > = {
+  'third-party-project': {
+    forWhom: 'Small. Anonymous on purpose until a public name is cleared.',
+    detail:
+      'Process, not the book: gather material that already sounds like them, stand a voice repo, ship a first piece that still holds, hand over files they can edit. Loop proof only.',
+  },
   'shimmering-stars': {
     forWhom:
-      'Factory proof by public product name. Same shop that stands up Studio and Engineering work.',
+      'Medium. Live product stamp, and the proof that deliverables are getting faster.',
     detail:
-      'What shipped: production sign-in (Google and GitHub), crash reporting, and page views with no private birth-chart data in the analytics. Smaller stopwatch: local run, tickets, commit, production under three minutes.',
+      'What shipped: production sign-in (Google and GitHub), crash reporting, and page views with no private birth-chart data in the analytics. Clock: local run, tickets, commit, production under three minutes. That stopwatch is the speed story.',
+  },
+  'brand-persona': {
+    forWhom:
+      'Large. Brand public persona and brand-to-system when tokens fit. Idea only.',
+    detail:
+      'What would hold: houses and doors that stay one person in public, files a Day-2 owner can edit, design tokens into the theme when that shape is sold. Token bridge is not in main yet. Pro bono path is not a finished stand-up.',
+  },
+  'tip-of-spear': {
+    forWhom:
+      'XL. Macovin is the tip of the spear. Meanwhile keeps the shop.',
+    detail:
+      'Tickets, CST, Storybook, Playwright, WCAG, and CI as exhaust from shipping, not grooming theater. This site is the sample. Evolution of the process happens in the project by automating another agentic layer.',
+  },
+  'rnd-employees': {
+    forWhom: 'XXL. Pocket R&D. Not a cold buy.',
+    detail:
+      'Lean cycle as one super-task: stand it up, time what held, keep that. Pre-prompted persona agents act as employees on tickets (complete, comment, hand off) so the stakeholder loop stays in the ticket.',
   },
   'elder-care': {
     forWhom:
@@ -39,9 +65,15 @@ const extraCopy: Record<
 };
 
 function statusLabel(example: SiteExample): string {
-  return example.status === 'shipped'
-    ? 'Shipped / MVP done'
-    : 'Idea / coming work';
+  if (example.size) {
+    if (example.status === 'shipped') return `${example.size} / shipped`;
+    if (example.status === 'anonymous') return `${example.size} / loop proof`;
+    if (example.status === 'spear') return `${example.size} / tip of the spear`;
+    return `${example.size} / idea`;
+  }
+  if (example.status === 'shipped') return 'Shipped / live';
+  if (example.status === 'anonymous') return 'Loop proof / anonymous';
+  return 'Idea / coming work';
 }
 
 export const WorkPage: PageComponentType = () => {
@@ -49,12 +81,12 @@ export const WorkPage: PageComponentType = () => {
     <PageShell>
       <section className="relative overflow-hidden border-b-[3px] border-ink bg-grain">
         <PageSection className="pb-8 md:pb-10">
-          <SectionIntro as="h1" eyebrow="Work" title="Factory proof (sites later)">
+          <SectionIntro as="h1" eyebrow="Work" title="Factory proof by size">
             <p>
-              Shipped products show up by public name as live factory proof.
-              Everything else is a later / secondary site idea and says so. Home
-              has the Studio and Engineering sizes. This shelf is proof and
-              ideas, not named-person cases.
+              Small through XXL on one shelf. Shimmering Stars is the Medium
+              clock: deliverables getting faster. This site is the tip of the
+              spear for XL. Dollars stay in the conversation. No named-person
+              cases. No third-party Wix credit.
             </p>
           </SectionIntro>
         </PageSection>
@@ -64,7 +96,7 @@ export const WorkPage: PageComponentType = () => {
         {siteExamples.map((example, index) => {
           const photo = photoById[example.id] ?? 'workElder';
           const copy = extraCopy[example.id];
-          const featured = index === 0;
+          const featured = example.id === 'shimmering-stars';
           const panelTone = featured ? 'bg-primary' : 'bg-secondary-soft';
 
           return (
@@ -91,7 +123,13 @@ export const WorkPage: PageComponentType = () => {
                   <PhotoCredit id={photo} className="mt-0" />
                 </div>
               </figure>
-              <div className={cn('p-6 md:p-8', panelTone, featured ? 'text-primary-fg' : 'text-ink')}>
+              <div
+                className={cn(
+                  'p-6 md:p-8',
+                  panelTone,
+                  featured ? 'text-primary-fg' : 'text-ink',
+                )}
+              >
                 <p className={cn('eyebrow', featured ? 'text-ink' : undefined)}>
                   {statusLabel(example)}
                 </p>
@@ -145,11 +183,12 @@ export const WorkPage: PageComponentType = () => {
       <section className="border-t-[3px] border-ink bg-band-dusk text-surface">
         <PageSection>
           <h2 className="max-w-2xl font-display text-3xl uppercase tracking-tight text-primary md:text-4xl text-balance">
-            Got a size on the ladder that fits?
+            Got a size that fits?
           </h2>
           <p className="mt-4 max-w-xl text-base leading-relaxed text-surface/80 md:text-lg text-pretty">
-            Studio stand-ups or Engineering rails. Tell us which shape fits.
-            List prices live on the home ladder. Messy notes welcome.
+            Voice repo, site stamp, brand that holds, rails, or R&amp;D talk.
+            Tell us which shape fits. We name dollars in the conversation.
+            Messy notes welcome.
           </p>
           <div className="mt-8">
             <Button to="/contact" className="no-underline">
